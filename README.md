@@ -11,7 +11,7 @@ The "units in stock" counter (starts at 20) is a **front-end demo counter only**
 
 ## Facts on the page
 Baldr Cologne for Men, 100 mL, eau de parfum strength (15% fragrance oil), $70 AUD, notes Saffron • Amber • Cedar, runes ᛒᚨᛚᛞᚱ. Gradient black flat glass bottle with gold sprayer and gold lid. Online only, Australia only, road freight, not to Tasmania. Flammable note included. Product photo is a placeholder box (TODO: swap in the real photo).
-Coming-soon cards (no prices, no order buttons): body sprays Berserker, Ragnar, Leonidas (amber glass spray bottles); body butters Baldr and Odin (jars). Artwork is simple branded SVG, not photos. TODO: confirm scents/details for the body butter and swap in real photos when available.
+Coming-soon cards (no prices, no order buttons): body sprays Ragnar and Bjorn (gloss black glass, gold sprayer, real bottle photo); a second cologne Odin (blue flat gradient bottle concept); body butters Baldr and Odin (jars). Artwork is simple branded SVG, not photos. TODO: confirm scents/details for the body butter and swap in real photos when available.
 
 ## Test
 `python3 test_baldr.py` (Playwright): counter 20 -> 0, backorder state, persistence, reset, 390px/1440px screenshots into `screenshots/`.
