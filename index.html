@@ -117,6 +117,14 @@ header img{width:44px;height:44px;border-radius:50%;border:1px solid var(--gold-
   display:flex;align-items:center;justify-content:center;gap:3cqw;padding:2.2cqw 0;white-space:nowrap}
 .band b{font-family:var(--head);font-size:clamp(.78rem,8.6cqw,1.7rem);letter-spacing:.16em;text-transform:uppercase;color:var(--gold-b);text-shadow:0 0 12px rgba(212,162,74,.5)}
 .band .rune{color:var(--gold);font-size:clamp(.8rem,6cqw,1.2rem)}
+.photo-pic{background:#0d0d0e}
+.photo-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.32);filter:brightness(.95) contrast(1.05)}
+.photo-pic .band{top:50%}
+.photo-pic::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15),transparent 40%,rgba(0,0,0,.65))}
+.nameplate{position:absolute;left:0;right:0;bottom:7cqw;z-index:2;text-align:center;line-height:1.1}
+.nameplate b{display:block;font-family:var(--head);font-size:clamp(.9rem,9cqw,1.5rem);letter-spacing:.16em;color:var(--gold-b);text-shadow:0 2px 8px #000}
+.nameplate span{font-size:clamp(.5rem,4cqw,.7rem);letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.band{z-index:3}
 .cs-body{padding:.9rem .9rem 1.1rem}
 .cs-body .k{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--fire);font-weight:700}
 .cs-body h4{font-family:var(--head);text-transform:uppercase;letter-spacing:.05em;font-size:1.3rem;color:var(--text);margin:.1rem 0 .3rem;line-height:1.1}
@@ -140,6 +148,7 @@ footer img{width:84px;margin:0 auto .8rem;border-radius:12px;border:1px solid va
   .cs-grid.three{grid-template-columns:repeat(3,1fr)}
   .cs-grid.three .cs-card:first-child{grid-column:auto}
   .cs-grid.one{max-width:15.5rem}
+  .cs-grid.two{grid-template-columns:repeat(2,1fr);max-width:31rem}
   .ship{grid-template-columns:repeat(3,1fr)}
   .section{padding:4.5rem 0}
   .cs-body h4{font-size:1.45rem}
@@ -228,7 +237,7 @@ footer img{width:84px;margin:0 auto .8rem;border-radius:12px;border:1px solid va
   <div class="wrap">
     <p class="eyebrow">The Armoury · Coming 2027</p>
     <h2>More gear is being forged.</h2>
-    <p class="lead" style="margin:0;max-width:34rem">A second cologne, three body sprays and a body butter are on the way. No dates yet. Follow the forge on Instagram.</p>
+    <p class="lead" style="margin:0;max-width:34rem">A second cologne, two body sprays and two body butters are on the way. No dates yet. Follow the forge on Instagram.</p>
 
     <div class="group">
       <h3>Colognes <em>Flat glass bottle</em></h3>
@@ -244,28 +253,23 @@ footer img{width:84px;margin:0 auto .8rem;border-radius:12px;border:1px solid va
     </div>
 
     <div class="group">
-      <h3>Body Sprays <em>Amber glass spray bottles</em></h3>
-      <div class="cs-grid three">
+      <h3>Body Sprays <em>Gloss black glass</em></h3>
+      <div class="cs-grid two">
+
 
         <article class="cs-card">
-          <div class="pic" style="--glow:rgba(70,170,200,.30)">
-            <svg viewBox="0 0 200 200" role="img" aria-label="Berserker body spray, amber glass spray bottle"><use href="#spray"/><text x="100" y="146" text-anchor="middle" class="lbl">BERSERKER</text><text x="100" y="159" text-anchor="middle" class="lbl2">BODY SPRAY</text></svg>
-            <div class="band"><span class="rune">ᚠ</span><b>Coming Soon</b><span class="rune">ᚠ</span></div>
-          </div>
-          <div class="cs-body"><p class="k">Body Spray</p><h4>Berserker</h4><p>Fresh citrus and marine over cedar and vetiver.</p></div>
-        </article>
-
-        <article class="cs-card">
-          <div class="pic" style="--glow:rgba(255,140,40,.32)">
-            <svg viewBox="0 0 200 200" role="img" aria-label="Ragnar body spray, amber glass spray bottle"><use href="#spray"/><text x="100" y="146" text-anchor="middle" class="lbl">RAGNAR</text><text x="100" y="159" text-anchor="middle" class="lbl2">BODY SPRAY</text></svg>
+          <div class="pic photo-pic">
+            <img src="img/spray-bottle.jpg" alt="Ragnar body spray: 100 mL gloss black glass bottle with a gold sprayer" style="transform-origin:38% 42%" width="640" height="640" loading="lazy">
+            <div class="nameplate"><b>RAGNAR</b><span>Body Spray</span></div>
             <div class="band"><span class="rune">ᚠ</span><b>Coming Soon</b><span class="rune">ᚠ</span></div>
           </div>
           <div class="cs-body"><p class="k">Body Spray</p><h4>Ragnar</h4><p>Rustic woods and rum.</p></div>
         </article>
 
         <article class="cs-card">
-          <div class="pic" style="--glow:rgba(170,60,40,.34)">
-            <svg viewBox="0 0 200 200" role="img" aria-label="Leonidas body spray, amber glass spray bottle"><use href="#spray"/><text x="100" y="146" text-anchor="middle" class="lbl">LEONIDAS</text><text x="100" y="159" text-anchor="middle" class="lbl2">BODY SPRAY</text></svg>
+          <div class="pic photo-pic">
+            <img src="img/spray-bottle.jpg" alt="Leonidas body spray: 100 mL gloss black glass bottle with a gold sprayer" style="transform-origin:62% 42%" width="640" height="640" loading="lazy">
+            <div class="nameplate"><b>LEONIDAS</b><span>Body Spray</span></div>
             <div class="band"><span class="rune">ᚠ</span><b>Coming Soon</b><span class="rune">ᚠ</span></div>
           </div>
           <div class="cs-body"><p class="k">Body Spray</p><h4>Leonidas</h4><p>Oud wood and moss.</p></div>
@@ -275,13 +279,20 @@ footer img{width:84px;margin:0 auto .8rem;border-radius:12px;border:1px solid va
 
     <div class="group">
       <h3>Body Butters <em>Jars</em></h3>
-      <div class="cs-grid one">
+      <div class="cs-grid two">
         <article class="cs-card">
           <div class="pic" style="--glow:rgba(212,162,74,.32)">
             <svg viewBox="0 0 200 200" role="img" aria-label="Baldr body butter jar"><use href="#jar"/><text x="100" y="132" text-anchor="middle" class="lbl">BALDR</text><text x="100" y="146" text-anchor="middle" class="lbl2">BODY BUTTER</text></svg>
             <div class="band"><span class="rune">ᛒ</span><b>Coming Soon</b><span class="rune">ᛒ</span></div>
           </div>
           <div class="cs-body"><p class="k">Body Butter</p><h4>Baldr</h4><p>Details revealed soon.</p></div>
+        </article>
+        <article class="cs-card">
+          <div class="pic" style="--glow:rgba(150,150,170,.26)">
+            <svg viewBox="0 0 200 200" role="img" aria-label="Odin body butter jar"><use href="#jar"/><text x="100" y="132" text-anchor="middle" class="lbl">ODIN</text><text x="100" y="146" text-anchor="middle" class="lbl2">BODY BUTTER</text></svg>
+            <div class="band"><span class="rune">ᛟ</span><b>Coming Soon</b><span class="rune">ᛟ</span></div>
+          </div>
+          <div class="cs-body"><p class="k">Body Butter</p><h4>Odin</h4><p>Details revealed soon.</p></div>
         </article>
       </div>
     </div>
